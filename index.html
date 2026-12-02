@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Your Virtual Teddy Bear ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#">♡ <span>Little Teddy</span></a>
+    <button class="icon-button" id="themeBtn" aria-label="Toggle night mode">☾</button>
+  </header>
+
+  <main class="hero">
+    <section class="intro">
+      <span class="eyebrow">A LITTLE SURPRISE FOR YOU Sriya ✨</span>
+      <h1>Hey, <span>Beautiful!</span></h1>
+      <p class="subtitle">
+        I couldn't send you a real hug right now,
+        so I created a little friend to deliver one.
+      </p>
+
+      <div class="teddy-stage" id="teddyStage">
+        <div class="sparkle sparkle-one">✦</div>
+        <div class="sparkle sparkle-two">✧</div>
+        <div class="sparkle sparkle-three">♡</div>
+
+        <div class="teddy" id="teddy">
+          <svg viewBox="0 0 340 390" role="img"
+               aria-label="An adorable brown teddy bear holding a pink heart">
+            <defs>
+              <radialGradient id="fur" cx="38%" cy="28%" r="75%">
+                <stop offset="0%" stop-color="#d6a477"/>
+                <stop offset="48%" stop-color="#a96e43"/>
+                <stop offset="100%" stop-color="#704329"/>
+              </radialGradient>
+              <radialGradient id="muzzle" cx="40%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="#f6dfc4"/>
+                <stop offset="100%" stop-color="#d9b38f"/>
+              </radialGradient>
+              <radialGradient id="heart" cx="35%" cy="25%" r="75%">
+                <stop offset="0%" stop-color="#ffb4cc"/>
+                <stop offset="100%" stop-color="#e94e83"/>
+              </radialGradient>
+              <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fff" stop-opacity=".6"/>
+                <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="shadow">
+                <feGaussianBlur stdDeviation="5"/>
+              </filter>
+            </defs>
+
+            <!-- Ground shadow -->
+            <ellipse cx="170" cy="370" rx="100" ry="13"
+                     fill="#8b5265" opacity=".16" filter="url(#shadow)"/>
+
+            <!-- Legs -->
+            <g class="legs">
+              <ellipse cx="111" cy="326" rx="43" ry="53" fill="url(#fur)"/>
+              <ellipse cx="229" cy="326" rx="43" ry="53" fill="url(#fur)"/>
+              <ellipse cx="111" cy="351" rx="25" ry="17" fill="url(#muzzle)"/>
+              <ellipse cx="229" cy="351" rx="25" ry="17" fill="url(#muzzle)"/>
+            </g>
+
+            <!-- Body -->
+            <ellipse cx="170" cy="267" rx="84" ry="104" fill="url(#fur)"/>
+            <ellipse cx="170" cy="283" rx="53" ry="67" fill="url(#muzzle)"/>
+
+            <!-- Ears -->
+            <g class="ears">
+              <circle cx="95" cy="82" r="37" fill="url(#fur)"/>
+              <circle cx="245" cy="82" r="37" fill="url(#fur)"/>
+              <circle cx="96" cy="83" r="21" fill="#b96f68"/>
+              <circle cx="244" cy="83" r="21" fill="#b96f68"/>
+            </g>
+
+            <!-- Head -->
+            <ellipse cx="170" cy="154" rx="105" ry="102" fill="url(#fur)"/>
+
+            <!-- Face highlights -->
+            <ellipse cx="134" cy="102" rx="37" ry="20"
+                     fill="url(#shine)" opacity=".55"/>
+
+            <!-- Muzzle -->
+            <ellipse cx="170" cy="184" rx="52" ry="37" fill="url(#muzzle)"/>
+
+            <!-- Eyes -->
+            <g class="eyes">
+              <ellipse cx="133" cy="149" rx="8" ry="11" fill="#38231c"/>
+              <ellipse cx="207" cy="149" rx="8" ry="11" fill="#38231c"/>
+              <circle cx="136" cy="145" r="2.5" fill="white"/>
+              <circle cx="210" cy="145" r="2.5" fill="white"/>
+            </g>
+
+            <!-- Nose and smile -->
+            <path d="M158 176 Q170 166 182 176 Q170 189 158 176"
+                  fill="#493027"/>
+            <path d="M170 186 Q164 199 154 194 M170 186 Q176 199 186 194"
+                  fill="none" stroke="#69402f" stroke-width="3"
+                  stroke-linecap="round"/>
+
+            <!-- Cheeks -->
+            <ellipse cx="108" cy="182" rx="15" ry="9" fill="#f28c9e" opacity=".55"/>
+            <ellipse cx="232" cy="182" rx="15" ry="9" fill="#f28c9e" opacity=".55"/>
+
+            <!-- Arms -->
+            <g class="arms">
+              <ellipse class="left-arm" cx="83" cy="247" rx="30" ry="57"
+                       transform="rotate(24 83 247)" fill="url(#fur)"/>
+              <ellipse class="right-arm" cx="257" cy="247" rx="30" ry="57"
+                       transform="rotate(-24 257 247)" fill="url(#fur)"/>
+            </g>
+
+            <!-- Heart -->
+            <g class="bear-heart">
+              <path d="M170 278
+                C151 258 115 242 119 220
+                C123 197 153 197 170 218
+                C187 197 217 197 221 220
+                C225 242 189 258 170 278Z"
+                fill="url(#heart)"/>
+              <path d="M137 218 Q145 208 155 218"
+                    stroke="white" stroke-width="5"
+                    opacity=".6" fill="none" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="stage-caption" id="stageCaption">
+          Your little teddy is waiting for you ♡
+        </div>
+      </div>
+
+      <div class="message-card">
+        <span class="message-icon">💌</span>
+        <p id="message">
+          You deserve all the happiness in this world.
+          Never forget how special you are!
+        </p>
+      </div>
+
+      <div class="action-grid">
+        <button class="action primary" id="hugBtn">🫂 Give me a hug</button>
+        <button class="action secondary" id="kissBtn">😘 Send a kiss</button>
+        <button class="action secondary" id="complimentBtn">💗 Compliment me</button>
+        <button class="action secondary" id="danceBtn">💃 Let's dance</button>
+        <button class="action secondary" id="comfortBtn">🥺 I feel sad</button>
+        <button class="action secondary" id="surpriseBtn">🎁 Surprise me</button>
+      </div>
+
+      <p class="footer-note">
+        Made with a little code and a lot of affection ♡
+      </p>
+    </section>
+  </main>
+
+  <div id="effects" aria-hidden="true"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
